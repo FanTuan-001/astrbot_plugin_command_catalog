@@ -1,0 +1,21 @@
+{
+    "enable_auto_register": {
+        "description": "自动注册新指令到目录",
+        "type": "bool",
+        "default": true,
+        "hint": "启用后，当新指令被注册时会自动添加到目录"
+    },
+    "default_permission": {
+        "description": "默认权限等级",
+        "type": "int",
+        "default": 0,
+        "options": [0, 1, 2, 3],
+        "hint": "0=所有用户, 1=VIP, 2=Mod, 3=Admin"
+    },
+    "max_commands_per_user": {
+        "description": "每个用户最多可添加的指令数",
+        "type": "int",
+        "default": 10,
+        "hint": "限制普通用户添加指令的数量，管理员不受限"
+    }
+}
